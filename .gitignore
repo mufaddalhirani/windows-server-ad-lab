@@ -1,0 +1,39 @@
+# Virtual machine images and installation media
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.iso
+*.ova
+*.ovf
+*.box
+.vbox-prev
+
+# Credentials, keys, and private configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+secrets/
+private/
+*password*
+*credential*
+
+# Raw evidence, logs, and generated policy reports
+evidence/
+*.log
+*.evtx
+*.html
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.tmp
+*.bak
